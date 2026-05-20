@@ -14,7 +14,23 @@ addBtn.addEventListener("click", function(){
 
     const li = document.createElement("li");
 
-    li.textContent = taskText;
+    const span = document.createElement("span");
+
+    span.textContent = taskText;
+
+    const deleteBtn = document.createElement("button");
+
+    deleteBtn.textContent = "X";
+
+    deleteBtn.addEventListener("click", function(){
+
+        li.remove();
+
+    });
+
+    li.appendChild(span);
+
+    li.appendChild(deleteBtn);
 
     taskList.appendChild(li);
 
